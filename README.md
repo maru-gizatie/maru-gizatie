@@ -1,67 +1,127 @@
-# Hi, I'm Maru Gizatie 
+# ⚡ MARU GIZATIE
 
-### Software Engineering Student | Aspiring Full-Stack Developer
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,40:102A56,75:087EA4,100:00D4FF&text=MARU%20GIZATIE&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%7C%20BUILDING%20THE%20FUTURE&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:050816,40:102A56,75:087EA4,100:00D4FF\&text=MARU%20GIZATIE\&fontSize=60\&fontColor=FFFFFF\&fontAlignY=40\&desc=SOFTWARE%20ENGINEERING%20%7C%20BUILDING%20THE%20FUTURE\&descAlignY=60\&animation=twinkling)" width="100%"/> \</p>
 
-I’m a Software Engineering student from **Bahir Dar, Ethiopia**, passionate about building useful digital solutions and continuously improving my programming skills.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Software+Engineering+Student;Full-Stack+Development+Enthusiast;Learning+%7C+Building+%7C+Improving;Turning+Ideas+Into+Digital+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=20\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=750\&lines=Software+Engineering+Student;Full-Stack+Development+Enthusiast;Learning+%7C+Building+%7C+Improving;Turning+Ideas+Into+Digital+Solutions)" /> \</p>
 
-- 🌱 Currently learning: **Python, Node.js, Express, MongoDB, Tailwind CSS, and Next.js**
-- 💻 Interested in: **Web Development, Software Engineering, and Technology**
-- ⚽ Hobbies: Football, fitness, and gaming
-- 🎯 Goal: Become a skilled Full-Stack Developer
-- 📫 Contact: **marugizatie20@gmail.com**
+\<p align="center">   \<a href="[https://github.com/maru-gizatie](https://github.com/maru-gizatie)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-050816?style=for-the-badge&logo=github&logoColor=00D4FF](https://img.shields.io/badge/GitHub-Profile-050816?style=for-the-badge\&logo=github\&logoColor=00D4FF)"/>   \</a>   \<img src="[https://img.shields.io/badge/Focus-Full--Stack-087EA4?style=for-the-badge](https://img.shields.io/badge/Focus-Full--Stack-087EA4?style=for-the-badge)"/>   \<img src="[https://komarev.com/ghpvc/?username=maru-gizatie&style=for-the-badge&color=087EA4&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=maru-gizatie\&style=for-the-badge\&color=087EA4\&label=PROFILE+VIEWS)"/> \</p>
 
 ---
 
-## 💻 Technologies & Skills
+## 👨‍💻 ABOUT ME
 
-### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+```yaml
+name: Maru Gizatie
+role: Software Engineering Student
+focus: Full-Stack Development
+interests:
+  - Software Engineering
+  - Web Development
+  - Programming
+  - Problem Solving
+mindset: Learn | Build | Improve | Repeat
+```
 
-### Frameworks & Libraries
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+I am a Software Engineering student passionate about programming, technology, and developing practical digital solutions.
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+I enjoy exploring programming languages, understanding software architecture, solving technical problems, and continuously improving my development skills.
 
-### Currently Learning
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+**My philosophy:** Think critically. Write clean code. Build consistently.
 
 ---
 
-## 📊 GitHub Statistics
+## 💻 PROGRAMMING LANGUAGES & TECHNOLOGIES
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maru-gizatie&show_icons=true&theme=tokyonight&hide_border=true)
+### 🟢 Currently Working With
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maru-gizatie&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,java,cpp,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,js,java,cpp,git,github,vscode\&theme=dark)"/>
+\</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=maru-gizatie&theme=tokyonight&hide_border=true)
+### 🔵 Currently Learning
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,mysql,react,python&theme=dark](https://skillicons.dev/icons?i=php,mysql,react,python\&theme=dark)"/>
+\</p>
+
+- Object-Oriented Programming
+- Backend Development
+- Database Management
+- Modern Frontend Development
+
+### 🟣 Future Learning Roadmap
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=typescript,nodejs,express,postgres,docker,aws,go,rust&theme=dark](https://skillicons.dev/icons?i=typescript,nodejs,express,postgres,docker,aws,go,rust\&theme=dark)"/> \</p>
+
+- Advanced JavaScript and TypeScript
+- Node.js and Backend Engineering
+- REST APIs and System Design
+- Advanced Database Engineering
+- Cloud Computing and DevOps
+- Go and Rust
+
+*These are learning goals, not claims of professional proficiency.*
 
 ---
 
-## 🏆 GitHub Trophies
+## 📊 GITHUB ANALYTICS
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=maru-gizatie&theme=tokyonight&no-frame=true&row=1)
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=maru-gizatie&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=maru-gizatie\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=maru-gizatie&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=maru-gizatie\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
 
----
-
-## 🔗 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maru-gizatie)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Ms15g)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marugizatie20@gmail.com)
+\<p align="center">   \<img width="80%" src="[https://streak-stats.demolab.com?user=maru-gizatie&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=maru-gizatie\&theme=tokyonight\&hide_border=true)"/> \</p>
 
 ---
 
-⭐ *Always learning, building, and growing.*
+## 🏆 GITHUB ACHIEVEMENTS
+
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=maru-gizatie&theme=tokyonight&no-frame=true&no-bg=true&column=4](https://github-profile-trophy.vercel.app/?username=maru-gizatie\&theme=tokyonight\&no-frame=true\&no-bg=true\&column=4)"/> \</p>
+
+---
+
+## 📈 CONTRIBUTION ACTIVITY
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=maru-gizatie&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=maru-gizatie\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/> \</p>
+
+### 🌌 Isometric Contribution Calendar
+
+\<p align="center">   \<img src="[https://github.com/jstrieb/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only](https://github.com/jstrieb/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only)" width="49%"/>   \<img src="[https://github.com/jstrieb/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only](https://github.com/jstrieb/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only)" width="49%"/> \</p>
+
+---
+
+## 🎯 MY DEVELOPMENT JOURNEY
+
+```text
+01  Programming Fundamentals
+        |
+02  Object-Oriented Programming
+        |
+03  Frontend Development
+        |
+04  Backend Development
+        |
+05  Database Engineering
+        |
+06  APIs & Software Architecture
+        |
+07  Advanced Full-Stack Development
+        |
+08  Building Real-World Applications
+```
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&lines=Every+expert+was+once+a+beginner.;Consistency+creates+progress.;Keep+learning.+Keep+building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&pause=1200\&color=00D4FF\&center=true\&vCenter=true\&width=700\&lines=Every+expert+was+once+a+beginner.;Consistency+creates+progress.;Keep+learning.+Keep+building)."/> \</p>
+
+---
+
+## 🌍 CONNECT WITH ME
+
+\<p align="center">   \<a href="[https://github.com/maru-gizatie](https://github.com/maru-gizatie)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://t.me/Ms15g](https://t.me/Ms15g)">     \<img src="[https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge\&logo=telegram\&logoColor=white)"/>   \</a>   \<a href="mailto\:marugizatie20\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+
+---
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=130&color=0:00D4FF,50:102A56,100:050816&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=130\&color=0:00D4FF,50:102A56,100:050816\&section=footer)"/> \</p>
+
+\<p align="center">   \<b>⚡ THINK • CODE • CREATE • INNOVATE ⚡\</b> \</p>
+
+\<p align="center">
+&#x20; \<sub>Building tomorrow, one line of code at a time.\</sub>
+\</p>
