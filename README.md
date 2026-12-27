@@ -65,8 +65,9 @@ Hello! I'm **Maru Gizatie**, a Software Developer interested in designing, build
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=maru-gizatie&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Maru's GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maru-gizatie&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=maru-gizatie&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="180" alt="Maru's GitHub statistics" />
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=maru-gizatie&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180" alt="Most used programming languages" />
 </p>
 
 <p align="center">
