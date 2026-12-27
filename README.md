@@ -95,7 +95,7 @@ Hello! I'm **Maru Gizatie**, a Software Developer interested in designing, build
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 if u want to contact me
 
 <p align="center">
   <a href="https://github.com/maru-gizatie"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
