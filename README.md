@@ -22,10 +22,10 @@
 
 Hello! I'm **Maru Gizatie**, a Software Developer interested in designing, building, and improving practical software solutions.
 
-- 💻 Focused on full-stack development and software engineering.
-- 🧩 Enjoy solving problems and turning ideas into useful applications.
-- 🌱 Continuously learning, experimenting, and improving my development workflow.
-- ⚽ Outside coding: football and gaming.
+-  Focused on full-stack development and software engineering.
+-  Enjoy solving problems and turning ideas into useful applications.
+-  Continuously learning, experimenting, and improving my development workflow.
+-  Outside coding: football and gaming.
 
 > **My approach:** Understand the problem. Build a solution. Keep improving.
 
@@ -51,29 +51,8 @@ Hello! I'm **Maru Gizatie**, a Software Developer interested in designing, build
   <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA and Linux" />
 </p>
 
----
-
-## 🚀 Featured Projects
-
-A few projects from my development work:
-
-### ✈️ Smart Travel Booking System
-A Java console-based project focused on object-oriented programming and travel booking workflows.
-
-[View repository](https://github.com/maru-gizatie/Smart-Travel-Booking-System)
-
-### 🧮 BMI Calculator
-A bilingual BMI calculator project with metric and imperial input support.
-
-[View repository](https://github.com/maru-gizatie/bmi-calculator)
-
-### 🎱 Bingo App
-A browser-based bingo application with a live caller experience.
-
-[Explore my repositories](https://github.com/maru-gizatie?tab=repositories) for the latest project source and updates.
 
 ---
-
 ## 🎯 Current Focus
 
 - Strengthening Java and object-oriented programming.
